@@ -1,2 +1,3 @@
-# lyric-pulse-site
-Official website for Lyric Pulse by Kladkom
+# Lyric Pulse
+
+A coming-soon page for Lyric Pulse by Kladkom.
